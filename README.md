@@ -1,1 +1,0 @@
-# math-mean-mode-variance
